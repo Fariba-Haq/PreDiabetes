@@ -1,0 +1,62 @@
+item,recomputed,draft,difference
+"AUROC, All",0.677,0.678,-0.001
+"SD, All",0.013,0.014,-0.001
+"Calibration slope, All",0.9,0.94,-0.04
+"Slope of averaged predictions, All",0.92,0.94,-0.02
+"O/E, All",1.0,1.0,0.0
+"AUROC, No race",0.676,0.677,-0.001
+"SD, No race",0.014,0.014,0.0
+"Calibration slope, No race",0.91,0.94,-0.03
+"Slope of averaged predictions, No race",0.92,0.94,-0.02
+"O/E, No race",1.0,1.0,0.0
+"AUROC, Transportable",0.674,0.675,-0.001
+"SD, Transportable",0.011,0.013,-0.002
+"Calibration slope, Transportable",0.89,0.94,-0.05
+"Slope of averaged predictions, Transportable",0.91,0.94,-0.03
+"O/E, Transportable",1.0,1.0,0.0
+"AUROC, Minimal profile",0.639,0.639,0.0
+"SD, Minimal profile",0.008,0.008,0.0
+"Calibration slope, Minimal profile",1.0,1.0,0.0
+"Slope of averaged predictions, Minimal profile",1.0,1.0,0.0
+"O/E, Minimal profile",1.0,1.0,0.0
+Rule: share referred,0.353,0.353,0.0
+"Sensitivity, ADA-style rule",0.47,0.47,0.0
+"PPV, ADA-style rule",0.177,0.177,0.0
+"Sensitivity, All",0.573,0.569,0.004
+"PPV, All",0.215,0.214,0.001
+"Found only by model, All",443.0,438.0,5.0
+"Found only by rule, All",237.0,239.0,-2.0
+"Sensitivity, No race",0.574,0.575,-0.001
+"PPV, No race",0.216,0.216,0.0
+"Found only by model, No race",446.0,442.0,4.0
+"Found only by rule, No race",237.0,232.0,5.0
+"Sensitivity, Transportable",0.568,0.571,-0.003
+"PPV, Transportable",0.213,0.215,-0.002
+"Found only by model, Transportable",445.0,441.0,4.0
+"Found only by rule, Transportable",249.0,239.0,10.0
+"Sensitivity, Minimal profile",0.5,0.501,-0.001
+"PPV, Minimal profile",0.188,0.189,-0.001
+"Found only by model, Minimal profile",319.0,323.0,-4.0
+"Found only by rule, Minimal profile",260.0,260.0,0.0
+"Net benefit at 0.15, All",0.027,0.027,0.0
+"Net benefit at 0.15, Minimal profile",0.017,0.017,0.0
+"Net benefit at 0.15, ADA-style rule",0.011,0.011,0.0
+"Net benefit at 0.15, Test all",-0.02,-0.02,0.0
+"AUROC, Female",0.671,0.671,0.0
+"AUROC, Male",0.641,0.641,0.0
+"AUROC, Hispanic",0.678,0.678,0.0
+"AUROC, Non-Hispanic Black",0.688,0.688,0.0
+"AUROC, Non-Hispanic White",0.657,0.657,0.0
+"AUROC, Other",0.658,0.658,0.0
+"AUROC, Age 12-15",0.68,0.68,0.0
+"AUROC, Age 16-19",0.676,0.676,0.0
+"2015-18 AUROC, All",0.621,0.621,0.0
+"2015-18 O/E, All",1.39,1.39,0.0
+"2015-18 AUROC, Minimal profile",0.614,0.614,0.0
+"2015-18 O/E, Minimal profile",1.81,1.81,0.0
+"2015-18 calibration slope, All",0.62,0.62,0.0
+"Benchmark AUROC, Logistic regression",0.679,0.679,0.0
+"Benchmark AUROC, XGBoost",0.67,0.67,0.0
+"Benchmark AUROC, HistGBM",0.668,0.669,-0.001
+"Benchmark AUROC, Stacked four-domain",0.677,0.679,-0.002
+"Benchmark AUROC, ADA-style rule",0.568,0.568,0.0

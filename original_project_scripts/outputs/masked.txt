@@ -1,0 +1,4 @@
+T0 watch+profile                                                       one-masked-model AUC=0.640 | dedicated-model AUC=0.637
+T1 +one-time questionnaire (SES,health hx,lifestyle,waist,race)        one-masked-model AUC=0.665 | dedicated-model AUC=0.668
+T2 +diet                                                               one-masked-model AUC=0.671 | dedicated-model AUC=0.668
+T3 all                                                                 one-masked-model AUC=0.671 | dedicated-model AUC=0.668

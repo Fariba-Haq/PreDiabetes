@@ -1,0 +1,6 @@
+rows 15149 cols 108 prev 0.133
+A_wearable_profile (age,sex,ht,wt,BMI,activity)         n=  6  LR roc=0.639 pr=0.218 | GBM roc=0.637 pr=0.210
+B_A+waist+screen                                        n=  8  LR roc=0.647 pr=0.219 | GBM roc=0.647 pr=0.216
+C_B+onboarding_qs (smoking,BP,chol,health,limits)       n= 14  LR roc=0.648 pr=0.220 | GBM roc=0.647 pr=0.217
+D_C+food_log_groups                                     n= 50  LR roc=0.675 pr=0.238 | GBM roc=0.657 pr=0.217
+E_all_features                                          n=108  LR roc=0.679 pr=0.250 | GBM roc=0.668 pr=0.233

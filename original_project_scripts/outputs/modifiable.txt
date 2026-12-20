@@ -1,0 +1,32 @@
+non-modifiable only (age,sex,height,race): 0.611
++ body size (weight,BMI,waist): 0.645
++ modifiable behaviours (activity,screen,smoking,diet): 0.654
+behaviours alone: 0.549
+
+Odds ratio per 1 SD (adjusted LR):
+RIAGENDR      0.664
+PTot          0.849
+RIDAGEYR      0.865
+RaceEth_1     0.907
+DTot          0.936
+PAminWk       0.945
+BMXHT         0.953
+RaceEth_0     0.973
+FTot          0.973
+Legume        0.985
+AddSugars     0.986
+SolidFat      0.988
+PNut          0.988
+BMIcat        0.990
+Smk5Days      0.996
+GRefine       1.004
+VTot          1.014
+GWhole        1.027
+MealsOut      1.050
+RaceEth_3     1.052
+RaceEth_2     1.099
+ScreenTime    1.140
+BMXWT         1.144
+BMXWAIST      1.265
+
+unique PAminWk values: 1570  ScreenTime: 42  BMIcat: [np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0)]

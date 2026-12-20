@@ -1,0 +1,9 @@
+unassigned: []
+start  watch+profile  n=6  AUC=0.639
++ diet 24h food groups                                                   n= 41 AUC=0.671 (+0.032)
++ socioeconomic (income,edu,household,food insecurity,insurance,home)    n= 66 AUC=0.676 (+0.005)
++ health history (BP,chol,self-rated,asthma,Rx,visits)                   n= 85 AUC=0.679 (+0.004)
++ race/ethnicity                                                         n= 89 AUC=0.680 (+0.001)
++ tape: waist                                                            n= 90 AUC=0.681 (+0.001)
++ lifestyle Qs (screen,smoking,limits)                                   n= 95 AUC=0.680 (+-0.001)
++ meal habits (meals out, school meals, milk)                            n=108 AUC=0.679 (+-0.001)

@@ -1,0 +1,3 @@
+all 108            n=108 AUROC 0.679±0.011  BA 0.628
+6 watch+profile    n=  6 AUROC 0.639±0.011  BA 0.595
+T1 (no diet)       n= 60 AUROC 0.663±0.012  BA 0.612
